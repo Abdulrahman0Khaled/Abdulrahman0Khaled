@@ -1,6 +1,6 @@
 # AI Engineering
 
-**Arabic search · AI agents · Evaluation** · [Get in touch](#get-in-touch)
+**Saudi Arabia** · Arabic search · AI agents · Evaluation
 
 I build Arabic search systems and AI agents that help teams find evidence and make decisions. I lead small engineering teams and work hands-on with retrieval-augmented generation (RAG), tool integration, and evaluation.
 
@@ -39,11 +39,3 @@ Two questions, one fictional booking policy. How should the agent respond?
 </details>
 
 **Tools I use** · Python, FastAPI, LangGraph, SQL, ChromaDB, Docker, MLflow
-
-## Get in touch
-
-[Request contact on GitHub (public)](https://github.com/Abdulrahman0Khaled/Abdulrahman0Khaled/issues/new?template=contact.yml) about an AI project, a technical question, or a collaboration. English and Arabic are welcome.
-
-**Anyone can read the post.** Choose a topic and keep the default title. GitHub shows your username. Please leave out contact details, private links, and confidential material.
-
-<p dir="rtl">للتواصل بالعربية، يكفي اختيار الموضوع. الطلب يظهر للعامة باسم حسابك. لا تكتب بريدك أو رقمك أو أي معلومات خاصة.</p>
