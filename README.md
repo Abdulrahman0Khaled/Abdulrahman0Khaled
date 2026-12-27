@@ -1,6 +1,7 @@
 # AI Engineering
 
-**Saudi Arabia** · Arabic search · AI agents · Evaluation
+**Saudi Arabia** · Arabic search · AI agents · Evaluation  
+**Contact** · [contact@qutb.dev](mailto:contact@qutb.dev)
 
 I build Arabic search systems and AI agents that help teams find evidence and make decisions. I lead small engineering teams and work hands-on with retrieval-augmented generation (RAG), tool integration, and evaluation.
 
